@@ -245,8 +245,7 @@ The `sim_tb.v` file provides:
 ## Authors
 
 - **Alaattin Burak Koçer**
-- **Necati Vural**
-- **Yiğit Yılmaz Yanç**
+- **Şeyma Kayıkçı**
 
 
 ## Notes
@@ -260,4 +259,5 @@ The `sim_tb.v` file provides:
 
 **Project Status**: Complete
 **Last Updated**: February 2026
+
 
