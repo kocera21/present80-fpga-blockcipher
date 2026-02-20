@@ -242,17 +242,12 @@ The `sim_tb.v` file provides:
 - **PicoBlaze-6**: Embedded processor core for Xilinx FPGAs
 - **FPGA Encryption**: Hardware-based cryptographic implementations
 
-## Authors & Contributors
+## Authors
 
-This project is part of an embedded systems lecture demonstrating:
-- Microcontroller integration
-- Hardware-software co-design
-- Cryptographic implementations on FPGA
-- Parallel processing and inter-core communication
+- **Alaattin Burak Koçer**
+- **Necati Vural**
+- **Yiğit Yılmaz Yanç**
 
-## License
-
-[Specify your license here - MIT, Apache 2.0, GPL, etc.]
 
 ## Notes
 
@@ -265,3 +260,4 @@ This project is part of an embedded systems lecture demonstrating:
 
 **Project Status**: Complete
 **Last Updated**: February 2026
+
